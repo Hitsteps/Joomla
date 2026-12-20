@@ -1,15 +1,15 @@
-# Hitsteps plugin for Joomla
+# Hitsteps for Joomla (legacy version 2.06)
 
-## About
+**Joomla 5 or 6?** [Download the current package and follow the installation guide](https://www.hitsteps.com/plugin/?type=joomla). The ZIP from this repository contains the old 2.06 plugin.
 
-This is a free version of Hitsteps plugin for Joomla.
-It allows Joomla users to install [Hitsteps Web Analytics](https://www.hitsteps.com/) functions easily to their Joomla website.
+**Joomla 2, 3 or 4?** Use the [archived guide and version 2.08 download](https://www.hitsteps.com/plugin/?type=joomla-legacy).
 
-Hitsteps Analytics is a powerful real time website visitor manager, it allow you to view and interact with your visitors in real time.
+## Check your first visit on Joomla 5 or 6
 
-### Prerequisites
+After you enable and save the plugin, open a public page on your site in a private window.
 
-You need to [have an account with Hitsteps](https://www.hitsteps.com/register.php)
+- **Signed up directly and haven’t confirmed your trial yet?** Within seven days of signup, return to **Setup → Verify installation** and look for **First visit recorded**. **Code found** only confirms that Hitsteps detected the tracking code.
+- **Already have dashboard access?** Look for your visit on the live dashboard.
 
 ## Authors
 
